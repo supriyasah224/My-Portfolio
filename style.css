@@ -109,6 +109,11 @@ button{
     font-weight: 600;
 }
 
+#typed-text{
+    color: #8b3f3f;
+    font-weight: 700;
+}
+
 .text-section p {
     font-size: 18px;
     margin-bottom: 30px;
